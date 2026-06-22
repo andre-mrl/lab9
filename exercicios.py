@@ -30,3 +30,17 @@ else:
         print(f"{numero[:5]}-{numero[5:9]}")
     else:
         print("Num pode!")
+
+# Questão 05
+frase = input("Diga-me uma frase: ")
+
+quantidade_vogais = 0
+indice_vogais = []
+
+for i, letra in enumerate(frase):
+    if letra.lower in "aeiou":
+        quantidade_vogais += 1
+        indice_vogais.append(i)
+
+print("Quantidade de vogais: ", quantidade_vogais)
+print("Índice de vogais: ", indice_vogais)
